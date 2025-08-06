@@ -1,13 +1,25 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-import App from './App';
+import StudentList from './App';
+import Users from './users';
+import Counter from './useState';
+import Timer from './useEffect';
+import FocusInput from './useRef';
+import KvadratHisob from './useMemo';
+import Counter2 from './useCallback';
 import reportWebVitals from './reportWebVitals';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <StudentList />
+    <Users/>
+    <Counter/>
+    <Timer/>
+    <FocusInput/>
+    <KvadratHisob/>
+    <Counter2/>
   </React.StrictMode>
 );
 

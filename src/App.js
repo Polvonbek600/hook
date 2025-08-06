@@ -1,25 +1,19 @@
 import logo from './logo.svg';
 import './App.css';
 
-function App() {
+function StudentList() {
+  const students = ["Qudrat", "Aziza", "Bekzod"];
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <ul>
+      {students.map((ism, index) => (
+        <li key={index}>{ism}</li>
+      ))}
+    </ul>
+
   );
+  
 }
 
-export default App;
+
+export default StudentList;
